@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+
+h1{
+            text-align: center;
+            font-family: 'Times New Roman', Times, serif;
+}
+.container {
+  display: grid;
+  grid-template-areas:
+    "header header"
+    "menu content"
+    "footer footer";
+  grid-template-columns: 1fr 3fr;
+  gap: 5px;
+  background-color: #4ea789;
+  padding: 5px;
+}
+.container > div {
+  background-color: rgba(255, 255, 255, 0.877);
+  padding: 10px;
+}
+.container > div.header {
+  grid-area: header;
+  text-align: center;
+}
+.container > div.menu {
+  grid-area: menu;
+}
+.container > div.content {
+  grid-area: content;
+}
+.container > div.footer {
+  grid-area: footer;
+}
+</style>
+</head>
+<body>
+
+<h1>Padaria</h1>
+
+<p>Aqui você encontra os melhores pães, doces e salgados.</p>
+
+<div class="container">
+  <div class="header"><h2>Bem-vindo à Padaria</h2></div>
+  <div class="menu"><a href="#">Pães</a><br><a href="#">Salgados</a><br><a href="#">Doces</a></div>
+  <div class="content"><h3>Sobre Nós</h3><p>Na nossa padaria, você encontra produtos de qualidade. Cada receita é feita com carinho e ingredientes selecionados para oferecer a você o melhor.</p></div>
+  <div class="footer"><h4>Contato
+    <p>Telefone (84) 1234-5678</p>
+  <p>E-mail: contato@padaria.com</p>
+  <p>Endereço: Rua dos Doces, 123 - Cidade</p>
+  <P>Horário de funcionamento: Segunda a Sexta, das 7h ás 19h</P>
+  </h4></div>
+</div>
+</body>
+</html>
